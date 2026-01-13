@@ -1,0 +1,16 @@
+[package]
+name = "simple_uds"
+version = "0.1.0"
+edition = "2024"
+
+default-run = "simple_uds"
+
+[dependencies]
+anyhow = "1.0.100"
+axum = { version = "0.8.6", features = ["tokio"] }
+hyper = "1.7.0"
+hyperlocal = "0.9.1"
+reqwest = "0.12.23"
+tokio = { version = "1.47.1", features = ["full"] }
+tower = "0.5.2"
+tower-http = { version = "0.6.6", features = ["add-extension"] }
